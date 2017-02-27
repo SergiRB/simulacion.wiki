@@ -1,6 +1,6 @@
 Asignación de tareas:
 
-Inicialización : Sotiris
+Inicialización : Sotiris\n
 Fuerza (A) : Elena
 Fuerza (B) : Xabi
 Integración (Euler) : Sergi - SergiRB
